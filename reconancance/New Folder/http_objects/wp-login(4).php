@@ -1,0 +1,1 @@
+log=tushar%40gmail.com&pwd=1234566&rememberme=forever&wp-submit=Log+In&redirect_to=http%3A%2F%2F192.168.1.102%2Fwordpress%2F&testcookie=1

@@ -1,0 +1,10 @@
+This Boot-to-Root challenge runs on a high-fidelity virtual environment. Due to its complexity, the VM has been split into 5 parts to ensure stable downloads.
+
+How to Extract:
+
+Download ALL 5 files (ending in .001, .002, etc.).
+Place all files in the same folder.
+Right-click the first file (ending in .001) and select 7-Zip > Extract Here.
+Wait for the extraction to finish. You will receive the final .ova file to import into VirtualBox/VMware.(Recommend for Virtualbox)
+
+Thank you for your patience with the file size.

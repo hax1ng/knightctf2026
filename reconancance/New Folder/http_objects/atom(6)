@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?><feed
+	xmlns="http://www.w3.org/2005/Atom"
+	xmlns:thr="http://purl.org/syndication/thread/1.0"
+	xml:lang="en-US"
+	>
+	<title type="text">KnightBlog Returns</title>
+	<subtitle type="text"></subtitle>
+
+	<updated>2026-01-18T19:22:12Z</updated>
+
+	<link rel="alternate" type="text/html" href="http://192.168.1.102/wordpress" />
+	<id>http://192.168.1.102/wordpress/index.php/feed/atom/</id>
+	<link rel="self" type="application/atom+xml" href="http://192.168.1.102/wordpress/index.php/feed/atom/" />
+
+	<generator uri="https://wordpress.org/" version="6.9">WordPress</generator>
+	<entry>
+		<author>
+			<name>kadmin_user</name>
+							<uri>http://192.168.1.102/wordpress</uri>
+						</author>
+
+		<title type="html"><![CDATA[Hello world!]]></title>
+		<link rel="alternate" type="text/html" href="http://192.168.1.102/wordpress/index.php/2026/01/18/hello-world/" />
+
+		<id>http://192.168.1.102/wordpress/?p=1</id>
+		<updated>2026-01-18T19:22:12Z</updated>
+		<published>2026-01-18T19:22:12Z</published>
+		<category scheme="http://192.168.1.102/wordpress" term="Uncategorized" />
+		<summary type="html"><![CDATA[Welcome to WordPress. This is your first post. Edit or delete it, then start writing!]]></summary>
+
+					<content type="html" xml:base="http://192.168.1.102/wordpress/index.php/2026/01/18/hello-world/"><![CDATA[
+<p>Welcome to WordPress. This is your first post. Edit or delete it, then start writing!</p>
+]]></content>
+		
+					<link rel="replies" type="text/html" href="http://192.168.1.102/wordpress/index.php/2026/01/18/hello-world/#comments" thr:count="1" />
+			<link rel="replies" type="application/atom+xml" href="http://192.168.1.102/wordpress/index.php/2026/01/18/hello-world/feed/atom/" thr:count="1" />
+			<thr:total>1</thr:total>
+			</entry>
+	</feed>

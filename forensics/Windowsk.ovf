@@ -1,0 +1,172 @@
+<?xml version="1.0"?>
+<Envelope ovf:version="1.0" xml:lang="en-US" xmlns="http://schemas.dmtf.org/ovf/envelope/1" xmlns:ovf="http://schemas.dmtf.org/ovf/envelope/1" xmlns:rasd="http://schemas.dmtf.org/wbem/wscim/1/cim-schema/2/CIM_ResourceAllocationSettingData" xmlns:vssd="http://schemas.dmtf.org/wbem/wscim/1/cim-schema/2/CIM_VirtualSystemSettingData" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:vbox="http://www.virtualbox.org/ovf/machine">
+  <References>
+    <File ovf:id="file1" ovf:href="Windowsk-disk001.vmdk"/>
+  </References>
+  <DiskSection>
+    <Info>List of the virtual disks used in the package</Info>
+    <Disk ovf:capacity="344959746048" ovf:diskId="vmdisk1" ovf:fileRef="file1" ovf:format="http://www.vmware.com/interfaces/specifications/vmdk.html#streamOptimized" vbox:uuid="50e5551a-e457-4611-b516-2b7b6d43b03b"/>
+  </DiskSection>
+  <NetworkSection>
+    <Info>Logical networks used in the package</Info>
+    <Network ovf:name="NAT">
+      <Description>Logical network used by this appliance.</Description>
+    </Network>
+  </NetworkSection>
+  <VirtualSystem ovf:id="Windowsk">
+    <Info>A virtual machine</Info>
+    <OperatingSystemSection ovf:id="120">
+      <Info>The kind of installed guest operating system</Info>
+      <Description>Windows10_64</Description>
+      <vbox:OSType ovf:required="false">Windows10_64</vbox:OSType>
+    </OperatingSystemSection>
+    <VirtualHardwareSection>
+      <Info>Virtual hardware requirements for a virtual machine</Info>
+      <System>
+        <vssd:ElementName>Virtual Hardware Family</vssd:ElementName>
+        <vssd:InstanceID>0</vssd:InstanceID>
+        <vssd:VirtualSystemIdentifier>Windowsk</vssd:VirtualSystemIdentifier>
+        <vssd:VirtualSystemType>virtualbox-2.2</vssd:VirtualSystemType>
+      </System>
+      <Item>
+        <rasd:Caption>4 virtual CPU</rasd:Caption>
+        <rasd:Description>Number of virtual CPUs</rasd:Description>
+        <rasd:ElementName>4 virtual CPU</rasd:ElementName>
+        <rasd:InstanceID>1</rasd:InstanceID>
+        <rasd:ResourceType>3</rasd:ResourceType>
+        <rasd:VirtualQuantity>4</rasd:VirtualQuantity>
+      </Item>
+      <Item>
+        <rasd:AllocationUnits>MegaBytes</rasd:AllocationUnits>
+        <rasd:Caption>4069 MB of memory</rasd:Caption>
+        <rasd:Description>Memory Size</rasd:Description>
+        <rasd:ElementName>4069 MB of memory</rasd:ElementName>
+        <rasd:InstanceID>2</rasd:InstanceID>
+        <rasd:ResourceType>4</rasd:ResourceType>
+        <rasd:VirtualQuantity>4069</rasd:VirtualQuantity>
+      </Item>
+      <Item>
+        <rasd:Address>0</rasd:Address>
+        <rasd:Caption>sataController0</rasd:Caption>
+        <rasd:Description>SATA Controller</rasd:Description>
+        <rasd:ElementName>sataController0</rasd:ElementName>
+        <rasd:InstanceID>3</rasd:InstanceID>
+        <rasd:ResourceSubType>AHCI</rasd:ResourceSubType>
+        <rasd:ResourceType>20</rasd:ResourceType>
+      </Item>
+      <Item>
+        <rasd:AddressOnParent>3</rasd:AddressOnParent>
+        <rasd:AutomaticAllocation>false</rasd:AutomaticAllocation>
+        <rasd:Caption>sound</rasd:Caption>
+        <rasd:Description>Sound Card</rasd:Description>
+        <rasd:ElementName>sound</rasd:ElementName>
+        <rasd:InstanceID>4</rasd:InstanceID>
+        <rasd:ResourceSubType>ensoniq1371</rasd:ResourceSubType>
+        <rasd:ResourceType>35</rasd:ResourceType>
+      </Item>
+      <Item>
+        <rasd:AddressOnParent>0</rasd:AddressOnParent>
+        <rasd:Caption>disk1</rasd:Caption>
+        <rasd:Description>Disk Image</rasd:Description>
+        <rasd:ElementName>disk1</rasd:ElementName>
+        <rasd:HostResource>/disk/vmdisk1</rasd:HostResource>
+        <rasd:InstanceID>5</rasd:InstanceID>
+        <rasd:Parent>3</rasd:Parent>
+        <rasd:ResourceType>17</rasd:ResourceType>
+      </Item>
+      <Item>
+        <rasd:AddressOnParent>1</rasd:AddressOnParent>
+        <rasd:AutomaticAllocation>true</rasd:AutomaticAllocation>
+        <rasd:Caption>cdrom1</rasd:Caption>
+        <rasd:Description>CD-ROM Drive</rasd:Description>
+        <rasd:ElementName>cdrom1</rasd:ElementName>
+        <rasd:InstanceID>6</rasd:InstanceID>
+        <rasd:Parent>3</rasd:Parent>
+        <rasd:ResourceType>15</rasd:ResourceType>
+      </Item>
+      <Item>
+        <rasd:AutomaticAllocation>true</rasd:AutomaticAllocation>
+        <rasd:Caption>Ethernet adapter on 'NAT'</rasd:Caption>
+        <rasd:Connection>NAT</rasd:Connection>
+        <rasd:ElementName>Ethernet adapter on 'NAT'</rasd:ElementName>
+        <rasd:InstanceID>7</rasd:InstanceID>
+        <rasd:ResourceSubType>E1000</rasd:ResourceSubType>
+        <rasd:ResourceType>10</rasd:ResourceType>
+      </Item>
+    </VirtualHardwareSection>
+    <vbox:Machine ovf:required="false" version="1.19-windows" uuid="{d754ff3e-c2f3-4f53-8519-bafdbbc6063b}" name="Windowsk" OSType="Windows10_64" snapshotFolder="Snapshots" lastStateChange="2026-01-19T21:44:14Z">
+      <ovf:Info>Complete VirtualBox machine configuration in VirtualBox format</ovf:Info>
+      <ExtraData>
+        <ExtraDataItem name="GUI/LastCloseAction" value="PowerOff"/>
+        <ExtraDataItem name="GUI/LastGuestSizeHint" value="1920,977"/>
+        <ExtraDataItem name="GUI/LastNormalWindowPosition" value="0,23,1920,1017,max"/>
+      </ExtraData>
+      <Hardware>
+        <CPU count="4">
+          <PAE enabled="false"/>
+          <LongMode enabled="true"/>
+          <HardwareVirtExLargePages enabled="true"/>
+        </CPU>
+        <Memory RAMSize="4069"/>
+        <HID Pointing="USBTablet"/>
+        <Display controller="VBoxSVGA" VRAMSize="128"/>
+        <BIOS>
+          <IOAPIC enabled="true"/>
+          <SmbiosUuidLittleEndian enabled="true"/>
+        </BIOS>
+        <USB>
+          <Controllers>
+            <Controller name="XHCI" type="XHCI"/>
+          </Controllers>
+        </USB>
+        <Network>
+          <Adapter slot="0" enabled="true" MACAddress="080027CA7FCB" type="82540EM">
+            <NAT localhost-reachable="true"/>
+          </Adapter>
+        </Network>
+        <AudioAdapter controller="HDA" useDefault="true" driver="WAS" enabled="true" enabledOut="true"/>
+        <Clipboard mode="Bidirectional"/>
+        <DragAndDrop mode="Bidirectional"/>
+        <GuestProperties>
+          <GuestProperty name="/VirtualBox/GuestAdd/Components/VBoxControl.exe" value="7.0.12r159484" timestamp="1768487823420274700" flags=""/>
+          <GuestProperty name="/VirtualBox/GuestAdd/Components/VBoxGuest.sys" value="7.0.12r159484" timestamp="1768487824390995900" flags=""/>
+          <GuestProperty name="/VirtualBox/GuestAdd/Components/VBoxHook.dll" value="7.0.12r159484" timestamp="1768487823551054500" flags=""/>
+          <GuestProperty name="/VirtualBox/GuestAdd/Components/VBoxMRXNP.dll" value="7.0.12r159484" timestamp="1768487824216291300" flags=""/>
+          <GuestProperty name="/VirtualBox/GuestAdd/Components/VBoxMouse.sys" value="7.0.12r159484" timestamp="1768487824391971500" flags=""/>
+          <GuestProperty name="/VirtualBox/GuestAdd/Components/VBoxSF.sys" value="7.0.12r159484" timestamp="1768487824391971501" flags=""/>
+          <GuestProperty name="/VirtualBox/GuestAdd/Components/VBoxService.exe" value="7.0.12r159484" timestamp="1768487824019870901" flags=""/>
+          <GuestProperty name="/VirtualBox/GuestAdd/Components/VBoxTray.exe" value="7.0.12r159484" timestamp="1768487824019870900" flags=""/>
+          <GuestProperty name="/VirtualBox/GuestAdd/HostVerLastChecked" value="7.0.12" timestamp="1768487964285915700" flags=""/>
+          <GuestProperty name="/VirtualBox/GuestAdd/InstallDir" value="C:/Program Files/Oracle/VirtualBox Guest Additions" timestamp="1768487823238842802" flags=""/>
+          <GuestProperty name="/VirtualBox/GuestAdd/Revision" value="159484" timestamp="1768487823238842801" flags=""/>
+          <GuestProperty name="/VirtualBox/GuestAdd/Version" value="7.0.12" timestamp="1768487823237864500" flags=""/>
+          <GuestProperty name="/VirtualBox/GuestAdd/VersionExt" value="7.0.12" timestamp="1768487823238842800" flags=""/>
+          <GuestProperty name="/VirtualBox/GuestInfo/Net/0/MAC" value="080027CA7FCB" timestamp="1768487824404660001" flags=""/>
+          <GuestProperty name="/VirtualBox/GuestInfo/Net/0/Status" value="Up" timestamp="1768487824404660000" flags=""/>
+          <GuestProperty name="/VirtualBox/GuestInfo/Net/0/V4/Broadcast" value="255.255.255.255" timestamp="1768487824403685001" flags=""/>
+          <GuestProperty name="/VirtualBox/GuestInfo/Net/0/V4/IP" value="10.0.2.15" timestamp="1768487824403685000" flags=""/>
+          <GuestProperty name="/VirtualBox/GuestInfo/Net/0/V4/Netmask" value="255.255.255.0" timestamp="1768487824403685002" flags=""/>
+          <GuestProperty name="/VirtualBox/GuestInfo/Net/Count" value="1" timestamp="1768487972358605400" flags=""/>
+          <GuestProperty name="/VirtualBox/GuestInfo/OS/Product" value="Windows 10" timestamp="1768487823236917200" flags=""/>
+          <GuestProperty name="/VirtualBox/GuestInfo/OS/Release" value="10.0.19045" timestamp="1768487823236917201" flags=""/>
+          <GuestProperty name="/VirtualBox/GuestInfo/OS/ServicePack" value="" timestamp="1768487823236917203" flags=""/>
+          <GuestProperty name="/VirtualBox/GuestInfo/OS/Version" value="" timestamp="1768487823236917202" flags=""/>
+          <GuestProperty name="/VirtualBox/GuestInfo/User/User3@WINDOWS/UsageState" value="Idle" timestamp="1768485158348433500" flags=""/>
+          <GuestProperty name="/VirtualBox/GuestInfo/User/User5@WINDOWS/UsageState" value="Idle" timestamp="1768485446568692800" flags=""/>
+          <GuestProperty name="/VirtualBox/GuestInfo/User/vboxuser@WINDOWS/UsageState" value="Idle" timestamp="1768487872071497100" flags=""/>
+          <GuestProperty name="/VirtualBox/HostInfo/GUI/LanguageID" value="en_US" timestamp="1768837360234394800" flags="RDONLYGUEST"/>
+        </GuestProperties>
+        <StorageControllers>
+          <StorageController name="SATA" type="AHCI" PortCount="2" useHostIOCache="false" Bootable="true" IDE0MasterEmulationPort="0" IDE0SlaveEmulationPort="1" IDE1MasterEmulationPort="2" IDE1SlaveEmulationPort="3">
+            <AttachedDevice type="HardDisk" hotpluggable="false" port="0" device="0">
+              <Image uuid="{50e5551a-e457-4611-b516-2b7b6d43b03b}"/>
+            </AttachedDevice>
+            <AttachedDevice passthrough="false" type="DVD" hotpluggable="false" port="1" device="0">
+              <Image uuid="{c276bbca-5845-46ec-b4ae-a732ccfe1078}"/>
+            </AttachedDevice>
+          </StorageController>
+        </StorageControllers>
+      </Hardware>
+    </vbox:Machine>
+  </VirtualSystem>
+</Envelope>
