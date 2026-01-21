@@ -287,6 +287,6 @@ These writeups are for educational purposes only. All challenges were completed 
 
 **Happy Hacking!** 🚩
 
-[Report Issues](https://github.com/yourusername/knightctf2026/issues) | [KnightCTF Website](https://2026.knightctf.com)
+[Report Issues](https://github.com/hax1ng/knightctf2026/issues) | [KnightCTF Website](https://2026.knightctf.com)
 
 </div>
